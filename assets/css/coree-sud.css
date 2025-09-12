@@ -1,0 +1,116 @@
+:root {
+    --asian-red: #D32F2F;
+    --asian-gold: #FFD700;
+    --asian-green: #2E7D32;
+    --asian-blue: #1976D2;
+}
+
+/* .hero-section {
+    min-height: 70vh;
+    color: white;
+    background-image: url('/assets/img/pays/coree-camelia/seoul.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+} */
+
+.hero-section {
+    position: relative;
+    background: url('../img/pays/coree-camelia/seoul.jpg') no-repeat center 30%;
+    background-size: cover;
+    min-height: 70vh;
+    z-index: 1;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.country-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.country-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+#titre {
+    /* police utilisé via google font*/
+    font-family: "Raleway", sans-serif;
+    color: var(--asian-red);
+    text-align: center;
+     /* texte centré */
+    width: 500px;
+    margin: auto;   
+    background-color: #fff;
+    /* couleur de fond */
+    padding: 20px 40px;
+    border-radius: 30px;
+    /* arrondi des bords */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    /* petite ombre douce */
+
+}
+
+#phrase-mc {
+    font-family: "Raleway", sans-serif;
+}
+
+.row {
+    font-family: "Raleway", sans-serif;
+    font-style: oblique;
+}
+
+/* Aligne toutes les colonnes sur la même hauteur */
+#pays .col-lg-3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Pour que les images gardent une taille uniforme */
+#pays img {
+    width: 100%;
+    /* prend toute la largeur de la colonne */
+    height: 200px;
+    /* choisis une hauteur fixe */
+    object-fit: cover;
+    /* recadre proprement sans déformer */
+    border-radius: 10px;
+    /* optionnel pour arrondir un peu */
+}
+
+.btn-asian {
+    background: linear-gradient(45deg, var(--asian-red), var(--asian-gold));
+    border: none;
+    color: white;
+    font-weight: 600;
+}
+
+.btn-asian:hover {
+    background: linear-gradient(45deg, #B71C1C, #FFC107);
+    color: white;
+}
+
+.section-title {
+    position: relative;
+    display: inline-block;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--asian-gold), var(--asian-red));
+}
+
+footer {
+    background-color: #2c3e50;
+}
